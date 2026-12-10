@@ -19,7 +19,7 @@ dependencies = [
 dev = [
     "pylint~=4.1.2",
     "ruff~=0.17.0",
-    "ty~=0.0.84",
+    "ty>=0.0.84,<1.2.0",
 ]
 
 [tool.pylint.MAIN]
